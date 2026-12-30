@@ -32,5 +32,3 @@ Deploy the `dist/` output directly to **Vercel**, **Netlify**, or **GitHub Pages
 - Default GitHub user, profile bio, skills, and curated project highlights live in `src/data/curated.ts`.
 - Fallback GitHub snapshot lives in `src/data/snapshot.ts`.
 - Pass `?user=<github-username>` in the URL or run `fetch <username>` inside the shell pane to inspect any public GitHub profile live.
-# portfolio-website
-# portfolio-website
